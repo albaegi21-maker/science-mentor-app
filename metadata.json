@@ -1,0 +1,6 @@
+{
+  "name": "사이언스 멘토",
+  "description": "AI 기반 과학 멘토링 매칭 및 바우처 관리 플랫폼 (초중고생과 4차 산업 Experts 매칭)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
